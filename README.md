@@ -1,6 +1,6 @@
-# KISS Principle Portfolio
+# KISS Principle Project
 
-A Spring Boot 4 portfolio project demonstrating a practical, tested understanding of the **KISS (Keep It Simple, Stupid)** principle. Four realistic scenarios each pair a "violation" (complexity added without a corresponding benefit) with a "solution" (the same behavior, expressed as simply as the problem allows), backed by JUnit 5 tests that prove the two sides behave identically.
+A Spring Boot 4 project that demonstrates a practical, tested understanding of the **KISS (Keep It Simple, Stupid)** principle. Four scenarios each pair a "violation" (complexity added without a corresponding benefit) with a "solution" (the same behavior, expressed as simply as the problem allows), backed by JUnit 5 tests proving the two sides behave identically.
 
 ## Overview
 
@@ -13,7 +13,7 @@ Complexity that outruns the problem it solves creates concrete, measurable costs
 - **False generality**: abstractions built for variation that never arrives, carried by every caller anyway
 - **Hidden dead code**: redundant branches and re-checks that exist but do nothing
 
-This portfolio demonstrates these costs and their solutions across four scenarios: an over-engineered design pattern for validation, construction, and abstraction, and over-nested conditional logic for calculation.
+This project walks through those costs and their fixes across four scenarios: an over-engineered design pattern for validation, construction, and abstraction, and over-nested conditional logic for calculation.
 
 ## Scenarios
 
@@ -220,4 +220,4 @@ Orlando Villegas (orvigas@gmail.com)
 
 ## License
 
-This is a portfolio project for educational purposes.
+This is a project for educational purposes.
